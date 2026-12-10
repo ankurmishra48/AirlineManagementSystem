@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+
+    <persistence-unit name="airlinePU">
+
+        <provider>
+            org.hibernate.jpa.HibernatePersistenceProvider
+        </provider>
+
+        <class>com.ankur.Entity.User</class>
+        <class>com.ankur.Entity.Passenger</class>
+        <class>com.ankur.Entity.Booking</class>
+        <class>com.ankur.Entity.Airport</class>
+        <class>com.ankur.Entity.Aircraft</class>
+        <class>com.ankur.Entity.Flight</class>
+        <class>com.ankur.Entity.Seat</class>
+        <class>com.ankur.Entity.Ticket</class>
+        <class>com.ankur.Entity.Payment</class>
+        <class>com.ankur.Entity.CardPayment</class>
+        <class>com.ankur.Entity.UpiPayment</class>
+        <class>com.ankur.Entity.AddOn</class>
+        <class>com.ankur.FlightOperations.Entity.Airport</class>
+        <class>com.ankur.FlightOperations.Entity.Gate</class>
+        <class>com.ankur.FlightOperations.Entity.Aircraft</class>
+        <class>com.ankur.FlightOperations.Entity.Employee</class>
+        <class>com.ankur.FlightOperations.Entity.Pilot</class>
+        <class>com.ankur.FlightOperations.Entity.CabinCrew</class>
+        <class>com.ankur.FlightOperations.Entity.Engineer</class>
+        <class>com.ankur.FlightOperations.Entity.OfficeStaff</class>
+        <class>com.ankur.FlightOperations.Entity.Licence</class>
+        <class>com.ankur.FlightOperations.Entity.Training</class>
+        <class>com.ankur.FlightOperations.Entity.Flight</class>
+        <class>com.ankur.FlightOperations.Entity.CrewAssignment</class>
+        <class>com.ankur.FlightOperations.Entity.FlightStatusLog</class>
+        <class>com.ankur.FlightOperations.Entity.MaintenanceRecord</class>
+
+        <exclude-unlisted-classes>true</exclude-unlisted-classes>
+        <properties>
+
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="com.mysql.cj.jdbc.Driver"/>
+
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:mysql://localhost:3306/airline_db"/>
+
+            <property name="jakarta.persistence.jdbc.user"
+                      value=DB_USER/>
+
+            <property name="jakarta.persistence.jdbc.password"
+                      value=DB_PASSWORD/>
+
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.MySQLDialect"/>
+
+            <property name="hibernate.hbm2ddl.auto"
+                      value="update"/>
+
+            <property name="hibernate.show_sql"
+                      value="true"/>
+
+            <property name="hibernate.format_sql"
+                      value="true"/>
+
+        </properties>
+
+    </persistence-unit>
+
+</persistence>
